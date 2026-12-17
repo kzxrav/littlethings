@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6e6eb"><meta name="description" content="A little diary for Don, full of things I never want to forget.">
+<title>The Little Things About Don ♡</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="experience">
+  <header class="masthead"><span class="eyebrow">THE DON FESTIVAL <i>✦</i> CHAPTER 02</span><h1>Little things about <em>Don.</em></h1><p>A few things that live rent-free in my head.</p></header>
+  <section class="book-area" aria-label="Interactive diary">
+    <div class="stage" id="stage"><canvas id="book" aria-label="Pink diary. Use Open diary or the page navigation controls." role="img"></canvas></div>
+    <p id="hint" class="hint">A little diary, just for you. Tap the cover to open it.</p>
+    <div class="controls" id="closedControls"><button class="primary" id="open">Open your diary <span>♡</span></button></div>
+    <div class="controls" id="openControls" hidden><button class="round" id="prev" aria-label="Previous page">‹</button><div class="counter"><span id="pageNumber">01 / 11</span><small>little moments</small></div><button class="round" id="next" aria-label="Next page">›</button></div>
+    <div class="utilities" id="utilities" hidden><button id="read" class="link">Read up close</button><span>·</span><button id="close" class="link">Close diary</button></div>
+    <div id="dots" class="dots" aria-label="Diary progress" hidden></div>
+    <p id="announcement" class="sr-only" aria-live="polite"></p>
+  </section>
+  <footer>Made with love, for my favourite girl. <span>♡</span></footer>
+</main>
+<dialog id="reader"><div class="reader-top"><span>THE LITTLE THINGS ♡</span><button id="readerClose" class="round" aria-label="Close reading view">×</button></div><div id="readerContent"></div><div class="reader-nav"><button id="readerPrev" class="round" aria-label="Previous spread">‹</button><span id="readerCount"></span><button id="readerNext" class="round" aria-label="Next spread">›</button></div></dialog>
+<script src="notes.js"></script><script src="diary.js"></script>
+</body></html>
